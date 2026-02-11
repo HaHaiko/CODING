@@ -1,0 +1,7 @@
+ADD WEBSITE ANIMATIONS
+- Solve animation & parallax effect crash
+- Fix animation & parallax effect on mobile devices
+- Add more parallax
+MINT BUTTON
+ABOUT US DESIGN
+LINK ABOUT US

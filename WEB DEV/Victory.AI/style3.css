@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inknut+Antiqua&display=swap');
+@font-face {
+    font-family: 'lulocleanw01-oneboldregular';
+    src: url('fontsfree-net-lulo-clean-w01-one-bold-webfont.woff2') format('woff2'),
+         url('fontsfree-net-lulo-clean-w01-one-bold-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+h1{
+ font-family: 'lulocleanw01-oneboldregular';
+  font-size: 30px;
+  color:white;
+}
+
+body {
+ background-image: url('chasm.png');
+   background-repeat: no-repeat;
+  background-size: cover;
+}
+h2{
+  font-family: 'Inknut Antiqua', serif;
+  font-size: 60px;
+  text-align: center;
+  color: #C8E0FE;
+}
+button{
+  border-radius: 25px;
+  color: darkblue;
+  padding: 16px 32px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  margin: 4px 2px;
+  transition-duration: 1s;
+  cursor: pointer;
+}
+
+.button1 {
+  background-color: #E5EBFA; 
+  color: darkblue;
+}
+
+.button1:hover {
+  background-color: #008CBA;
+  color: white;
+}
+
+.button2 {
+  background-color: #E5EBFA; 
+  color: darkblue; 
+  margin-top: 100px; 
+}
+
+.button2:hover {
+  background-color: #008CBA;
+  color: white;
+}
+
+
+
+.center {
+  justify-content: center;
+  align-items: center;
+  height: 20px;
+  position: relative;
+  display:flex;
+  margin-top: 50px;
+}
+
+.topnav {
+display: flex;
+overflow: hidden;
+align-item: center;
+justify-content: center;
+}
+
+.topnav a{
+  float: center;
+  text-align: center;
+  text-decoration: none;
+}
+
+.topnav h1{
+  float: left;
+  text-align: left;
+}
+
+.left{
+  float: left;
+  padding-left:200px
+}
+
+.right{
+  float: right;
+  padding-right: 200px;
+}
+

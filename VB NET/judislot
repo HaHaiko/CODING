@@ -1,0 +1,38 @@
+Module VBModule
+    Sub Main()
+        Console.WriteLine("Login Account")
+        
+        Console.Write("Username: ")
+        Dim username As String = Console.ReadLine()
+        
+        Console.Write("Password: ")
+        Dim pass As String = Console.ReadLine()
+        
+        If username = "Gacor" And pass = "Judi" Then
+            Console.WriteLine("Top 10 Penjudi")
+            Console.WriteLine("-----------------------")
+            Console.WriteLine("No.|   Nama   | Kelas | Total Win")
+            Console.WriteLine("-----------------------")
+            Console.WriteLine("1. | Ahung    | 11.4 | $10M")
+            Console.WriteLine("2. | Miat     | 11.3 | $5M")
+            Console.WriteLine("3. | Hendra   | 11.4 | $4M")
+            Console.WriteLine("4. | Pang     | 11.3 | $1M")
+        Else 
+            Console.WriteLine("Password ama Usernya salah bego")
+        End If
+    End Sub
+End Module
+
+
+Module VBModule
+    Sub Main()
+        Dim x as Integer = 1
+        Dim y as Integer
+        Do
+        y = x^2 + 2
+        Console.WriteLine("Jika x = " & x & ", y = " & y)
+        x = x + 1
+        Loop Until (x = 6)
+        Console.Readline()
+    End Sub
+End Module

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://kit.fontawesome.com/9e967a5cbf.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="chat.css">
+  <title>VictoryAI</title>
+</head>
+<body>
+  <div id="group-chats" class="groupchat">
+    <ul class="group-list">
+
+      <li><div class="group"><img src="insta.png"></div></li>
+    </ul>
+  </div>
+  <div class="sidebar"> <!--Search chats, home, settings, etc.-->
+    <div class="search">
+      <input type="text" placeholder="Find past conversations...">
+    </div>
+    <div class="chat-list"> <!--lists of bots, options too-->
+      <ul class="list-container">
+        <div id="Settings"><li><button><i class="fa-solid fa-gear"></i> Settings</button></li></div>
+        <li><button><i class="fa-solid fa-clock"></i> Saved Chats</button></li>
+        <li><button><i class="fa-solid fa-star"></i> Favourite</button></li>
+        <li><div class="message">Messages</div></li> <!--Border between messages and list-->
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li> <!--dummy bots-->
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+        <li><div class="bots"><img src="testpfp.png">Test bot</div></li>
+      </ul>
+    </div>
+  </div>
+  <div class="chatting">
+    <div id="settings" class="settings"> <!--settings-->
+      <div class="setting-options">
+        <div id="API" class="set-option">API</div>
+        <div id="Jailbreak" class="set-option">Jailbreak</div>
+        <div id="World Info" class="set-option">World Info</div>
+        <div id="Display" class="set-option">Display</div>
+      </div>
+      <div id="setting-info">
+        <h3>API</h3>
+        <div id="api-selector">
+          <select id="main-api">
+            <option value="kobold">KoboldAI</option>
+            <option value="koboldhorde">KoboldAI Horde</option>
+            <option value="textgenerationwebui">Oobabooga (Text Gen WebUI)</option>
+            <option value="novel">NovelAI</option>
+            <option value="openai">OpenAI</option>
+            <option value="poe">Poe</option>
+        </select>
+        <div id="api-insert">
+          <div id="poe_api" style="display: none;">
+            <h4 data-i18n="Poe.com Unofficial API">
+                Poe.com API
+            </h4>
+            <span>
+                <ol>
+                    <li>
+                        Follow <a href="https://docs.sillytavern.app/usage/api-connections/poe/" class="notes-link" target="_blank">these directions</a> to get your 'p-b cookie'
+                    </li>
+                    <li>Enter it in the box below:</li>
+                </ol>
+            </span>
+            <div class="widthFreeExpand">
+                <div class="flex-container">
+                    <input id="poe_token" class="text_pole flex1" type="text" maxlength="100" autocomplete="off" placeholder="Enter your API URL...">
+                    <div title="Clear your API key" class="menu_button fa-solid fa-circle-xmark clear-api-key" data-key="api_key_poe">
+                    </div>
+                </div>
+                <div class="neutral-warning">For privacy reasons, your API key will be hidden after you
+                    reload the page.</div>
+            </div>
+  
+            <input id="poe_connect" class="menu_button" type="button" value="Connect" style="display: block;">
+            <div id="api_loading_poe" class="api-load-icon fa-solid fa-hourglass fa-spin" style="display: none;"></div>
+  
+            <div class="range-block">
+                <div class="range-block-title">
+                    <h4 data-i18n="Bot">Bot</h4>
+                </div>
+                <div class="widthFreeExpand">
+                    <select id="poe_bots"><option value="capybara">Sage</option><option value="beaver">GPT-4</option><option value="a2_2">Claude+</option><option value="a2_100k">Claude-instant-100k</option><option value="chinchilla">ChatGPT</option><option value="a2">Claude-instant</option></select>
+                </div>
+            </div>
+            <div class="online_status4">
+                <div class="online_status_indicator4" style="background-color: rgb(0, 128, 0);"></div>
+                <div class="online_status_text4">Connected!</div>
+                </div>
+              </div>
+              <div id="openai_api" style="display: block; position: relative;">
+                <form id="openai_form" data-source="openai">
+                    <h4>OpenAI API key</h4>
+                    <span>
+                        <ol>
+                            <li>
+                                Follow<a href="https://docs.sillytavern.app/usage/api-connections/openai/" class="notes-link" target="_blank"> these directions </a> to get your OpenAI
+                                API key.
+                            </li>
+                            <li>Enter it in the box below:</li>
+                        </ol>
+                    </span>
+                    <div class="flex-container">
+                        <input id="api_key_openai" name="api_key_openai" class="text_pole flex1" maxlength="500" value="" type="text" autocomplete="off" placeholder="Enter your OpenAI API here...">
+                        <div title="Clear your API key" class="menu_button fa-solid fa-circle-xmark clear-api-key" data-key="api_key_openai"></div>
+                    </div>
+                    <div class="neutral_warning">For privacy reasons, your API key will be hidden after you
+                        reload the page.</div>
+                    <div>
+                        <h4 data-i18n="OpenAI Model">OpenAI Model</h4>
+                        <select id="model_openai_select">
+                            <option value="gpt-3.5-turbo" selected="selected">gpt-3.5-turbo</option>
+                            <option value="gpt-3.5-turbo-16k">gpt-3.5-turbo-16k</option>
+                            <option value="gpt-3.5-turbo-16k-0613">gpt-3.5-turbo-16k-0613</option>
+                            <option value="gpt-3.5-turbo-0613">gpt-3.5-turbo-0613</option>
+                            <option value="gpt-3.5-turbo-0301">gpt-3.5-turbo-0301</option>
+                            <option value="gpt-4">gpt-4</option>
+                            <option value="gpt-4-0613">gpt-4-0613</option>
+                            <option value="gpt-4-0314">gpt-4-0314</option>
+                            <option value="gpt-4-32k">gpt-4-32k</option>
+                            <option value="gpt-4-32k-0301">gpt-4-32k-0301</option>
+                            <option value="gpt-4-32k-0613">gpt-4-32k-0613</option>
+                        </select>
+                    </div>
+                    <div>
+                        <a id="openai_api_usage" href="https://platform.openai.com/account/usage">View API Usage Metrics</a>
+                    </div>
+                </form>
+                <div class="flex-container flex">
+                    <input id="api_button_openai" class="menu_button" type="submit" value="Connect" style="display: inline-block;">
+                </div>
+                <div id="api_loading_openai" class=" api-load-icon fa-solid fa-hourglass fa-spin" style="display: none;"></div>
+                <div class="online_status4">
+                    <div class="online_status_indicator4" style="background-color: rgb(0, 128, 0);"></div>
+                    <div class="online_status_text4">Valid</div>
+                </div>
+                <br>
+            </div>
+        </div>
+        </div>
+      </div>
+    </div>
+    <div class="header"> <!--for header (charprof and return sidebar button)-->
+      <div class="charprof" style="color:#edf6f9;"> <!--character profile-->
+        <img src="testpfp.png" alt="botpfp">
+        <h1>Vic-San</h1>
+        <button><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+    <div class="chats"> <!--area for bot's and user's messages-->
+      <div class="msg-bot"> <!--bot's message-->
+        <div class="bot-name"> <!--bot's pfp and name-->
+        <img src="testpfp.png" alt="botpfp">
+          <h2>Vic-san</h2>
+        </div>
+          <p>Hello!</p>
+      </div>
+      <div class="msg-user"> <!--user's message-->
+        <div class="user-name"> <!--user pfp and name-->
+        <img src="kianapfp.jpg" alt="userpfp">
+        <h2>Kiana (You)</h2>
+          </div>
+          <p>Hello</p>
+      </div>
+      <div class="msg-user"> <!--user's message-->
+        <div class="user-name"> <!--user pfp and name-->
+        <img src="kianapfp.jpg" alt="userpfp">
+        <h2>Kiana (You)</h2>
+          </div>
+          <p>Hello</p>
+      </div>
+      <div class="msg-user"> <!--user's message-->
+        <div class="user-name"> <!--user pfp and name-->
+        <img src="kianapfp.jpg" alt="userpfp">
+        <h2>Kiana (You)</h2>
+          </div>
+          <p>Hello</p>
+      </div>
+      <div class="msg-user"> <!--user's message-->
+        <div class="user-name"> <!--user pfp and name-->
+        <img src="kianapfp.jpg" alt="userpfp">
+        <h2>Kiana (You)</h2>
+          </div>
+          <p>Hello</p>
+      </div>
+    </div>
+    <form id="send_form" class="msg-input">
+      <div id="plus_button" class="fa-solid fa-plus"></div>
+      <textarea id="msg-text" placeholder="Type a message..." name="text"></textarea>
+          <div id="send_but" class="fa-solid fa-paper-plane" title="Send a message" style="display: flex;"></div>
+  </form>
+  </div>
+  <script src="script.js"></script>
+</body>

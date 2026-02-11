@@ -1,0 +1,331 @@
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&family=Quicksand:wght@300..700&display=swap');
+
+:root{
+  --background: #d9dadc;
+  --background2: #f5f5f5;
+  --widget: #ffffff;
+  --accent: #f56239;
+  --font-color: #80818b;
+}
+
+*{
+  box-sizing: border-box;
+}
+
+html{
+  background-color: var(--background);
+  height: 100vh;
+  padding-bottom: 1em;
+}
+
+.bx{
+  color: var(--font-color);
+  font-size: 16px;
+  padding: 0.5em;
+}
+
+body {
+  min-height: 100%;
+  background-color: var(--background2);
+  display:flex;
+  flex-direction: column;
+  border-radius: 1em;
+  padding: 1em;
+  color:var(--font-color);
+  font-family: Quicksand;
+}
+
+header {
+  height: 3.5rem;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+}
+
+/* Style yang konsisten untuk semua elemen header */
+.nav-logo,
+nav,
+.nav-account-menu {
+  background-color: var(--widget);
+  padding: 1em 1em;
+  border-radius: 10em;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-weight:500;
+}
+
+/* Khusus untuk nav di tengah */
+nav {
+  gap: 20px;
+  height: 3.5rem; /* Sesuaikan dengan tinggi logo dan search box */
+  box-sizing: border-box;
+}
+
+/* Style untuk link dalam nav */
+nav a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--font-color);
+  gap: 5px;
+  height: 100%;
+}
+
+/* Style untuk search input */
+.nav-search, .nav-inbox, .nav-account{
+  background-color: var(--background2);
+  border-radius: 1em;
+  padding: 1em, 1em;
+}
+
+.search-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--font-color);
+  margin-left: 1em;
+}
+
+.search-input::placeholder {
+  font-family: Quicksand;
+  font-weight: bold;
+}
+
+/* Logo */
+.nav-logo {
+  height: 3.5rem; /* Sesuaikan dengan tinggi lainnya */
+}
+
+main{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1em;
+  width: 100%;
+  border-radius: 1em;
+  margin-top: 1em;
+  flex-grow: 1;
+}
+
+/**First widget**/
+.home {
+  background-color: var(--widget);
+  border-radius: 1em;
+  padding: 1em;
+}
+
+.home-hero {
+  background-image: url('assets/herobg.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 50%;
+  border-radius: 1em;
+  position: relative;
+}
+
+.hero-bell {
+  position: absolute;
+  top: 0;
+  right: 0;
+  z-index: 3;
+  background-color: var(--widget);
+  border-radius: 1em;
+  margin: 0.5em;
+}
+
+.travel-widget {
+  background: white;
+  border-radius: 1em;
+  padding: 1em;
+  width: auto;
+  position:absolute;
+  bottom: 0;
+  left: 0;
+  margin: 0.5em;
+}
+
+.rem-icon{
+  padding: 0;
+  margin-right: 0.5em;
+}
+
+.date-time {
+  font-size: 0.75em;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 0.5em;
+}
+
+/**Second widget**/
+
+.bx-chevron-down{
+  padding: 0;
+  margin-left: 0.5em;
+}
+
+.schedule-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1em;
+}
+
+.schedule-header h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.month-selector {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.nav-btn, .calendar-btn, .dropdown-btn {
+  background: var(--background2);
+  color: var(--font-color);
+  border: none;
+  border-radius: 1em;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.nav-btn:hover, .calendar-btn:hover, .dropdown-btn:hover {
+  transform: scale(1.1);
+}
+
+.month-display {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--font-color);
+  background-color: var(--background2);
+  border-radius: 1em;
+  padding: 0.5em;
+}
+
+.calendar-btn {
+  font-size: 20px;
+}
+
+/**Second half**/
+.tasks{
+  background-color: var(--widget);
+  border-radius: 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  padding: 1em;
+  position: relative;
+}
+/**first widget**/
+.travel{
+  background-color: var(--widget);
+  border-radius: 1em;
+  border: 2px solid var(--background2);
+}
+
+.travel-widget2{
+  background: white;
+  border-radius: 1em;
+  padding: 1em;
+  width: auto;
+  bottom: 0;
+  left: 0;
+  margin: 0.5em;
+}
+
+.travel-account-menu {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-weight:500;
+  justify-content: center;
+}
+
+.travel-search{
+  background-color: var(--background2);
+  border-radius: 1em;
+  padding: 1em, 1em;
+}
+
+.travel-enter{
+  background-color: var(--accent);
+  border-radius: 1em;
+  padding: 1em, 1em;
+}
+
+.bx-send{
+  color:white;
+}
+
+.travel h1{
+  text-align: center;
+  color:#1a1a1a;
+}
+
+.travel p{
+  text-align: center;
+}
+
+.time-template{
+  margin-top: 1em;
+  font-size: 12px;
+  display:flex;
+  gap: 1em;
+  justify-content: center;
+}
+
+.time-opt{
+  background-color: var(--background2);
+  color:var(--font-color);
+  border-radius:1em;
+  padding:0.25em;
+}
+
+/**Second widget**/
+.todo-list {
+  background-color: #ffffff;
+  border: 2px solid var(--background2);
+  border-radius: 1em;
+  padding: 20px;
+  text-align: center;
+}
+
+.todo-list h1 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.todo-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-list li {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+}
+
+.todo-list input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.todo-list button {
+  background-color: var(--accent);
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 15px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 16px;
+}

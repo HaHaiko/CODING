@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Bisa ngapain nih JS</h2>
+<p>Mengubah Attribute Values HTML.</p>
+
+<button onclick="after()">After</button>
+
+<img id="myImage"
+     src="https://media.tenor.com/1W-HKNvj8UoAAAAM/cat.gif"
+     style="width:100px">
+
+<button onclick="before()">Before</button>
+
+<script>
+  function after() {
+    document.getElementById("myImage").src =
+      "https://media.tenor.com/t3dLLNaI50oAAAAe/cat-cats.png";
+  }
+
+  function before() {
+    document.getElementById("myImage").src =
+      "https://media.tenor.com/1W-HKNvj8UoAAAAM/cat.gif";
+  }
+</script>
+
+</body>
+</html>

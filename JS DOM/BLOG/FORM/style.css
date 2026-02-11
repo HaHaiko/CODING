@@ -1,0 +1,76 @@
+body{
+    background-image: url("https://static.dfoneople.com/publish/bbs_data_st1_neople/images/pds/479534c361/2019_03_25_07_33_007.jpg");
+    background-size: cover;
+}
+
+.title {
+    text-align: center;
+}
+
+.form {
+    padding: 15px;
+    background-color:brown;
+    box-shadow: 0 0 5px rgb(116, 240, 142);
+    border-radius: 5px;
+    width: 30%;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    display: inline-block;
+    margin-bottom: 10px;
+    border: none;
+    padding: 5px;
+    border-radius: 3px;
+    width: 100%;
+}
+
+.flex{
+    display:flex;
+}
+
+.check {
+    width : 10%
+ }
+
+ .modal-container {
+    display: none; /* Hide the modal by default */
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    width: 600px;
+    height: 400px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.modal h3 {
+    padding: 0;
+    margin: 0;
+}
+
+.modal span {
+    position: absolute;
+    top: 0;
+    right: 10px;
+    cursor: pointer;
+} 

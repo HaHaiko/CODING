@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fitness Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  </head>
+  <body>
+      <header>
+        <div class="nav-logo">FitPlan</div>
+        <nav>
+          <a href="#"><i class='bx bxs-home'></i>Home</a>
+          <a href="#"><i class='bx bxs-calendar'></i>Calendar</a>
+          <a href="#"><i class='bx bxs-time-five'></i>Activity</a>
+          <a href="#"><i class='bx bxs-chat'></i>Messages</a>
+          <a href="#"><i class='bx bx-cog'></i>Settings</a>
+        </nav>
+        <div class="nav-account-menu">
+          <div class="nav-search">
+            <i class='bx bx-search'></i>
+            <input class="search-input" type="text" placeholder="Search here..."/></div>
+          <div class="nav-inbox"><i class='bx bx-bell' ></i></div>
+          <div class="nav-account"><i class='bx bxs-user'></i></div>
+        </div>
+      </header>
+      <main>
+        <div class="home">
+          <div class="home-hero">
+            <i class='bx bx-bell hero-bell'></i>
+            <div class="travel-widget">
+              <div class="widget-header"><b>Traveling to Switzerland</b></div>
+              <div class="travel-info">
+                  <div class="date-time">
+                    <div><i class='bx bx-calendar rem-icon'></i>11 Nov - 16 Nov</div>
+                    <div><i class='bx bx-time-five rem-icon'></i>11:00 AM</div>
+                  </div>
+              </div>
+            </div>
+          </div>
+          <div class="schedule">
+            <div class="schedule-header">
+              <h1>Upcoming Schedule</h1>
+              <div class="month-selector">
+                  <button class="nav-btn left"><i class='bx bx-chevron-left' ></i></button>
+                  <div class="month-display">
+                    <span>December 2024</span>
+                    <i class='bx bx-chevron-down' ></i>
+                  </div>
+                  <button class="nav-btn right"><i class='bx bx-chevron-right' ></i></button>
+              </div>
+          </div>
+          </div>
+        </div>
+        <div class="tasks">
+          <div class="travel">
+            <h1>Good Morning,<br>Nicholas</h1>
+            <p>A new day, a better you. Plan your productive activities ahead.</p>
+            <div class="travel-widget2">
+              <div class="travel-account-menu">
+                <div class="travel-search">
+                  <input class="search-input" type="text" placeholder="Search here..."/>
+                  <i class='bx bx-star'></i>
+                  <i class='bx bx-filter' ></i>
+                </div>
+                <div class="travel-enter"><i class='bx bx-send'></i></div>
+              </div>
+              <div class="time-template">
+                <div class="time-opt">Now</div>
+                <div class="time-opt">Tomorrow</div>
+                <div class="time-opt">Next Week</div>
+                <div class="time-opt">Custom</div>
+              </div>
+            </div>
+          </div>
+          <div class="todo-list">
+            <h1>To-Do List</h1>
+            <ul>
+              <li>
+                <input type="checkbox" id="task1">
+                <label for="task1">Complete homework</label>
+              </li>
+              <li>
+                <input type="checkbox" id="task2">
+                <label for="task2">Go grocery shopping</label>
+              </li>
+              <li>
+                <input type="checkbox" id="task3">
+                <label for="task3">Work out for 30 minutes</label>
+              </li>
+              <li>
+                <input type="checkbox" id="task4">
+                <label for="task4">Call mom</label>
+              </li>
+            </ul>
+            <button>Add Task</button>
+          </div>
+        </div>      
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

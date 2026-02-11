@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bandtai - Official</title>
+    <meta
+      name="description"
+      content="Situs resmi Nama Band. Musik, profil personel, jadwal, dan kontak."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="brand">
+          <div class="logo">BT</div>
+          <div>
+            <div style="font-weight: 700">BANDTAI</div>
+            <div class="muted" style="font-size: 13px">
+              Indie / Alternative · Since 2019
+            </div>
+          </div>
+        </div>
+        <nav>
+          <a class="btn" href="#music">Musik</a>
+          <a class="btn" href="#shows">Jadwal</a>
+          <a class="btn" href="#profile">Profil</a>
+          <a class="btn cta" href="#contact">Contact</a>
+        </nav>
+      </header>
+      <main>
+        <section class="hero">
+          <div>
+            <h1 style="color: white">Suara yang ingin kau dengar — BANDTAI</h1>
+            <p>
+              Single terbaru, video musik, dan cerita di balik lagu. Kami
+              memadukan melodi hangat dengan lirik reflektif—langsung dari ruang
+              latihan ke panggung.
+            </p>
+
+            <div class="card" id="music">
+              <h3 style="margin: 0 0 8px 0">Dengarkan</h3>
+
+              <div class="player">
+                <div class="tracks">
+                  <div class="track">
+                    <div class="dot"></div>
+                    <div>
+                      <strong>Single: Senja</strong>
+                      <div class="muted" style="font-size: 13px">
+                        3:21 · 2025
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="track">
+                    <div class="dot"></div>
+                    <div>
+                      <strong>EP: Malam</strong>
+                      <div class="muted" style="font-size: 13px">
+                        4 lagu · 2024
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="margin-top: 12px">
+                  <a class="pill" href="#">Play di streaming</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside>
+            <div
+              style="
+                text-align: center;
+                color: var(--muted);
+                font-size: 20px;
+                margin-bottom: 10px;
+              "
+            >
+              <strong>Featured Video</strong>
+            </div>
+
+            <div
+              style="
+                border-radius: 12px;
+                overflow: hidden;
+                background-color: rgba(255, 255, 255, 0.04);
+                box-shadow: 0 6px 30px rgba(2, 6, 23, 0.6);
+                padding: 10px;
+              "
+            >
+              <div
+                style="
+                  aspect-ratio: 16/9;
+                  background: #000;
+                  border-radius: 10px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  color: var(--muted);
+                "
+              >
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube-nocookie.com/embed/bHwhI85mQ9M?si=yDOiDkU_UjaPeb4i"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                ></iframe>
+              </div>
+
+              <div style="margin-top: 10px; text-align: left">
+                <div style="font-weight: 700">Music Video: Attached</div>
+
+                <div class="muted" style="font-size: 13px; margin-top: 6px">
+                  Direkam live — 2025
+                </div>
+              </div>
+            </div>
+          </aside>
+        </section>
+
+        <!-- SECTION 2: SHOWS -->
+
+        <section class="card" id="shows">
+          <h2 style="margin-top: 0">Jadwal Tampil</h2>
+          <a target="_blank" href="band.png"
+            ><img class="foto-bersama" src="band.png" alt=""
+          /></a>
+
+          <div class="muted" style="margin-bottom: 12px">
+            Tanggal, kota, dan venue. Booking: booking@bandtai.id
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                padding: 12px;
+                border-radius: 10px;
+                background: linear-gradient(
+                  180deg,
+                  rgba(255, 255, 255, 0.01),
+                  transparent
+                );
+              "
+            >
+              <div><strong>12 Des 2025</strong> — Yogyakarta, Bentara</div>
+              <div class="muted">Sold Out</div>
+            </div>
+
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                padding: 12px;
+                border-radius: 10px;
+                background: linear-gradient(
+                  180deg,
+                  rgba(255, 255, 255, 0.01),
+                  transparent
+                );
+              "
+            >
+              <div><strong>25 Des 2025</strong> — Jakarta, The Hall</div>
+              <div class="muted">200 tiket</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: NEWS / PRESS -->
+
+        <section class="card">
+          <h2 style="margin-top: 0">Berita & Press</h2>
+
+          <p class="muted">
+            Peliputan terbaru, review EP, dan foto. Dapatkan kit media lewat
+            email.
+          </p>
+        </section>
+
+        <!-- SECTION 4: PROFIL (diminta user) -->
+
+        <section class="card" id="profile">
+          <h2 style="margin-top: 0">Profil Band</h2>
+
+          <p class="muted">
+            Ringkasan singkat band — siapa kalian, gaya musik, dan visi
+            artistik.
+          </p>
+
+          <div
+            style="
+              display: flex;
+              gap: 18px;
+              align-items: flex-start;
+              flex-wrap: wrap;
+              margin-top: 12px;
+            "
+          >
+            <div style="flex: 1; min-width: 260px">
+              <h3 style="margin: 6px 0">Tentang BANDTAI</h3>
+
+              <p style="margin-top: 8px; color: var(--muted)">
+                BANDTAI adalah kumpulan musisi indie dari Depok. Didirikan pada
+                2019, kami mengeksplor suara antara folk, indie, dan elektronik
+                ringan. Lirik kami banyak bicara soal memori, ruang kota, dan
+                harapan kecil sehari-hari.
+              </p>
+
+              <h4 style="margin-top: 12px">Prestasi singkat</h4>
+
+              <ul class="muted">
+                <li>EP "Malam" masuk playlist editorial 2024.</li>
+
+                <li>Tur Jawa-Bali 2024 — 12 show.</li>
+
+                <li>Kolaborasi dengan Tenxi.</li>
+              </ul>
+
+              <div style="margin-top: 12px">
+                <strong>Manajemen</strong>
+
+                <div class="muted">Didgo Tri Hendro — manager@bandtai.id</div>
+              </div>
+
+              <div style="margin-top: 14px">
+                <strong>Testimoni singkat</strong>
+
+                <div class="muted" style="font-size: 13px; margin-top: 8px">
+                  "BANDTAI membawa suasana melankolis yang hangat — cocok untuk
+                  sore hari." — Majalah Musik Lokal
+                </div>
+              </div>
+            </div>
+
+            <div style="flex: 1.2; min-width: 320px">
+              <h3 style="margin: 6px 0">Personel</h3>
+
+              <div class="grid-3" style="margin-top: 10px">
+                <a href="callysta.html">
+                  <!-- Member 1 -->
+                  <div class="member">
+                    <div class="avatar" aria-hidden>
+                      <img src="callysta vocal.jpeg" alt="" />
+                    </div>
+
+                    <div class="name">Callysta</div>
+
+                    <div class="role">Vokal</div>
+
+                    <div class="muted" style="margin-top: 8px; font-size: 13px">
+                      Penulis lagu utama, suara hangat dengan karakter husky.
+                    </div>
+                  </div>
+                </a>
+                <a href="nicholas.html">
+                  <!-- Member 2 -->
+
+                  <div class="member">
+                    <div class="avatar" aria-hidden>
+                      <img src="nicholas gitar.jpeg" alt="" />
+                    </div>
+
+                    <div class="name">Nicholas Ananta</div>
+
+                    <div class="role">Gitar</div>
+
+                    <div class="muted" style="margin-top: 8px; font-size: 13px">
+                      GOATed guitarist.
+                    </div>
+                  </div>
+                </a>
+
+                <a href="richard.html">
+                  <!-- Member 3 -->
+                  <div class="member">
+                    <div class="avatar" aria-hidden>
+                      <img src="richard bass.jpeg" alt="" />
+                    </div>
+
+                    <div class="name">Richard</div>
+
+                    <div class="role">Bass</div>
+
+                    <div class="muted" style="margin-top: 8px; font-size: 13px">
+                      Energi panggung, groove solid, pengatur dinamika lagu.
+                    </div>
+                  </div>
+                </a>
+                <a href="seno.html">
+                  <!-- Member 4 -->
+
+                  <div class="member">
+                    <div class="avatar" aria-hidden>
+                      <img src="seno drum.jpeg" alt="" />
+                    </div>
+
+                    <div class="name">Seno</div>
+
+                    <div class="role">Drum</div>
+
+                    <div class="muted" style="margin-top: 8px; font-size: 13px">
+                      Beat kreatif dan penataan elektronik ringan.
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap"
+          >
+            <a class="pill" href="#">Instagram</a>
+
+            <a class="pill" href="#">YouTube</a>
+
+            <a class="pill" href="#">Spotify</a>
+
+            <a class="pill" href="#">Press Kit (PDF)</a>
+          </div>
+        </section>
+
+        <!-- SECTION 5: CONTACT -->
+
+        <section class="card" id="contact">
+          <h2 style="margin-top: 0">Kontak & Booking</h2>
+
+          <p class="muted">
+            Untuk booking, press kit, atau kolaborasi, hubungi:
+          </p>
+
+          <div
+            style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 10px"
+          >
+            <div
+              style="
+                min-width: 220px;
+                padding: 12px;
+                background: linear-gradient(
+                  180deg,
+                  rgba(255, 255, 255, 0.01),
+                  transparent
+                );
+                border-radius: 12px;
+              "
+            >
+              manager@bandtai.id
+            </div>
+
+            <div
+              style="
+                min-width: 220px;
+                padding: 12px;
+                background: linear-gradient(
+                  180deg,
+                  rgba(255, 255, 255, 0.01),
+                  transparent
+                );
+                border-radius: 12px;
+              "
+            >
+              +62 812-xxx-xxxx
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>© <span id="year"></span> BANDTAI — dibuat dengan ♫</footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

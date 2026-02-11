@@ -1,0 +1,132 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+header{
+    display: flex;
+    width: 100%;
+    background-color: rgba(24,24,24,255);
+    justify-content:space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+  }
+  
+.list1 {
+    display: inline;
+    color: white;
+  }
+  
+.list2 {
+    display:inline;
+    color:white;
+  }
+  
+li{
+    display: inline;
+    list-style: none;
+    color: white;
+    padding:10px;
+  }
+
+li:hover{
+    text-decoration: underline;
+}
+
+a{
+    text-decoration: none;
+    font-size: 15px;
+    color:white;
+}
+
+.logo{
+  padding: 0px;
+}
+
+.image-slider {
+  display: flex;
+  width: 100%;
+}
+
+.slide {
+  flex: 0 0 100%;
+  transition: transform 1s;
+  position:relative;
+  display:inline-block;
+}
+
+.slide::before {
+  content: ""; /* Required for the pseudo-element to render */
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.3); /* Black with 50% opacity */
+  pointer-events: none; /* Allows clicks to pass through to the image */
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+  display:block;
+}
+
+.sec1{
+  display: flex;
+  justify-content:space-between;
+}
+
+.text-wrapper{
+  width:40%;
+  text-align: left;
+  padding-left:20vh;
+  padding-top: 10vh;
+  
+}
+
+p{
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.jajar{
+  padding-top: 5px;
+  width: 500px;
+  overflow: hidden;
+  transform: skew(40deg)
+  
+}
+
+.jajar img {
+  width:200%;
+  transform:skew(-40deg);
+}
+
+.text-slide{
+  position:absolute;
+  top:40vh;
+  color: white;
+  padding: 10vh;
+
+}
+
+.models{
+  font-size: 30px;
+  overflow:hidden;
+  white-space: nowrap;
+  transition: width 0.5s;
+  font-family: "Kanit";
+}
+
+.huracan{
+  font-size: 80px;
+  overflow:hidden;
+  white-space: nowrap;
+  transition: width 0.5s;
+  font-family: "Kanit";
+}

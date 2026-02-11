@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="https://kit.fontawesome.com/9e967a5cbf.js" crossorigin="anonymous"></script>
+    <title>Page Title</title>
+    <link rel="stylesheet" href="account.css">
+  </head>
+  <body>
+    <div class="account-settings">
+      <div class="navbar">
+        <ul>
+          <li>Account Settings</li>
+          <li>Characters</li>
+        </ul>
+      </div>
+      <form action="/action_page.php">
+        <h3>Profile Picture</h3>
+        <input type="image" id="pfp" name="pfp">
+        <div class="set">
+          <h3>Username</h3><p>You can change this anytime.</p>
+        </div>
+        <input type="text" id="username" name="username">
+        <div class="set">
+          <h3>Name</h3><p> The name you will use for chatting.</p>
+        </div>
+        <input type="text" id="name" name="name">
+        <div class="set">
+          <h3>Bio</h3><p> This will be public to users.</p>
+        </div>
+        <textarea id="msg-text" placeholder="Tell who you are to the world!" name="text" rows="8" cols="50"></textarea>
+        <div class="set">
+          <h3>Persona</h3><p> Describe yourself to the AI!</p>
+        </div>
+        <textarea id="msg-text" placeholder="Who are you?" name="text" rows="8" cols="50"></textarea>
+        <div class="set">
+          <h3>Dark mode</h3><input type="checkbox" id="checkbox" name="checkbox">
+        </div>
+        <input type="submit" value="Submit">
+      </form>
+    </div>
+  </body>
+</html>

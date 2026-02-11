@@ -1,0 +1,112 @@
+html, body {
+    font-family: sans-serif;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+}
+  
+html {
+    background-color: #fec7be;
+  }
+  
+  h1{
+    font-size: var(--h1);
+    color:var(--white);
+  }
+  
+  h2{
+    font-size: var(--h2);
+  }
+  
+  h3{
+    font-size: var(--h3);
+  }
+  
+  h2, h4, p {
+    color: var(--white);
+  }
+  
+  h4 {
+    font-size: var(--h4);
+  }
+  
+  p {
+    font-size: var(--p);
+  }
+  
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #1a1b1c;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--pink);
+    border-radius: 10px;
+  }
+  
+  nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px 20px;
+    height: 60px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+  }
+  
+  .logo-container {
+    height: 40px; /* Keeps the logo container height consistent */
+  }
+  
+  .logo-link-block {
+    height: 100%; /* Ensures the logo scales with its container */
+  }
+  
+  .menu {
+    display: flex;
+    gap: 3rem;
+  }
+  
+  .menu a {
+    position: relative;
+    text-decoration: none;
+    color: var(--white);
+    font-size: 16px;
+  }
+  
+  .menu a::before {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--pink);
+    transition: width 0.3s ease-in-out;
+  }
+  
+  .menu a:hover::before {
+    width: 100%;
+  }
+
+/* MIDDLE SECTION */
+
+body{
+  display:flex;
+  
+}
+
+.mid-sect {
+    display: block;
+    background-color: #fff8ed;
+    width: 50%;
+    margin: 0 auto; /* Center the div horizontally */
+
+}

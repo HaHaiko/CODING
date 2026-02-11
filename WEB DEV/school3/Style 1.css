@@ -1,0 +1,90 @@
+/* ----- Styling secara umum ----- */
+body {
+  font-family: Arial, sans-serif;
+  background-color: lavenderblush;
+  color: midnightblue;
+  margin: 0;
+  padding: 0;
+  line-height: 1.7;
+}
+
+/* ----- Bagian Header ----- */
+header {
+  background-color: lavender;
+  text-align: center;
+  color: darkslateblue;
+  padding: 15px;
+  border-bottom: 4px solid white;
+}
+
+header h1 {
+  font-size: 2.3em;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 1.1em;
+  color: darkslategray;
+}
+
+/* ----- Judul Section ----- */
+section h2 {
+  color: midnightblue;
+  border-left: 5px solid darkseagreen;
+  padding-left: 10px;
+  margin-bottom: 8px;
+  font-size: 1.4em;
+}
+
+/* ----- Biodata Section ----- */
+.biodata {
+  background-color: honeydew;
+  border: 2px solid darkseagreen;
+  border-radius: 10px;
+  margin: 25px;
+  padding: 10px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+/* ----- Personality Section ----- */
+.personality {
+  background-color: mistyrose;
+  border: 2px solid lightcoral;
+  border-radius: 10px;
+  margin: 25px;
+  padding: 10px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  text-align: justify;
+}
+
+/* ----- Future Goal Section ----- */
+.dream {
+  background-color: powderblue;
+  border: 2px solid steelblue;
+  border-radius: 10px;
+  margin: 25px;
+  padding: 10px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  font-style: italic;
+  text-align: justify;
+}
+
+/* ----- Footer ----- */
+footer {
+  background-color: thistle;
+  text-align: center;
+  color: midnightblue;
+  padding: 15px;
+  font-size: 0.9em;
+  border-top: 3px solid white;
+}
+
+/* ----- Responsive Design ----- */
+@media (max-width: 600px) {
+  body {
+    font-size: 0.95em;
+  }
+  header h1 {
+    font-size: 1.8em;
+  }
+}
